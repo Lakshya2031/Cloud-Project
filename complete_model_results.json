@@ -1,0 +1,9 @@
+{
+    "Accuracy": 0.891,
+    "Precision": 0.9006,
+    "Recall": 0.879,
+    "Sensitivity": 0.879,
+    "Specificity": 0.903,
+    "F1 Score": 0.8897,
+    "ROC-AUC": 0.9574
+}

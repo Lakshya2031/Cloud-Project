@@ -1,0 +1,30 @@
+# Python environments and generated files
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+.aws/
+*.pem
+*.key
+credentials.json
+secrets.json
+secrets/
+
+# Reports and local test output
+REPORT.md
+REPORT.pdf
+/reports/
+/test.txt
+
+# Operating-system files
+.DS_Store
+Thumbs.db

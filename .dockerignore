@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.git/
+Copy_of_ADL_Project.ipynb
+complete_base_cnn.keras
+complete_model_results.json
